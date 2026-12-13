@@ -10,6 +10,7 @@
 Pelajari file-file di bawah ini **secara berurutan dari atas ke bawah**. Jangan lompat level sebelum paham logika SPOK dan hafal pola dasarnya.
 
 ### Fondasi Wajib (Baca Pertama Kali!)
+- [90-day-study-plan-ielts.md](90-day-study-plan-ielts.md) — **Jadwal Belajar 90 Hari Menuju IELTS** (Peta harian & mingguan dari Hari 1 sampai Hari 90 + Checklist H-7 Ujian!).
 - [00-panduan-master-spok.md](00-panduan-master-spok.md) — **Peta Master SPOK Indonesia vs Inggris (`S - V - O - M - P - T`)**, 8 jenis kata (*Parts of Speech*), dan analogi "Kereta Kalimat".
 
 ### Level 1 — Pemula (A1): Membangun Kerangka Kalimat yang Sah
@@ -37,6 +38,7 @@ Pelajari file-file di bawah ini **secara berurutan dari atas ke bawah**. Jangan 
 - [level-5-ielts-mastery/03-ielts-speaking-part-1-2-3.md](level-5-ielts-mastery/03-ielts-speaking-part-1-2-3.md) — Strategi Part 1, 2 (Cue Card), & 3, Formula Menjawab Terstruktur, Idiom Natural + Cara Baca, & Contoh Band 7.5.
 - [level-5-ielts-mastery/04-contoh-lengkap-writing-task-1-grafik-proses-peta.md](level-5-ielts-mastery/04-contoh-lengkap-writing-task-1-grafik-proses-peta.md) — Contoh Lengkap Task 1 Band 7.5+ (Grafik Data, Diagram Proses, & Peta Perubahan) + Bedah SPOK.
 - [level-5-ielts-mastery/05-bank-latihan-reading-dan-speaking-ielts.md](level-5-ielts-mastery/05-bank-latihan-reading-dan-speaking-ielts.md) — Mini Simulasi Academic Reading (10 Soal + Bedah Paraphrase) & Bank Latihan Speaking Part 1–3.
+- [level-5-ielts-mastery/06-bank-esai-task-2-lima-jenis-soal.md](level-5-ielts-mastery/06-bank-esai-task-2-lima-jenis-soal.md) — **Bank 5 Contoh Esai Task 2 Band 7.5+** (Opinion, Discussion, Adv/Disadv, Problem–Solution, Two-Part Question) + Bedah SPOK & Kosakata IPA.
 
 ### Paket File Hafalan (Buka & Ulang Setiap Hari 15 Menit!)
 - [hafalan/00-panduan-cara-baca-dan-ejaan.md](hafalan/00-panduan-cara-baca-dan-ejaan.md) — **Panduan Master Cara Baca (Ejaan Indonesia + IPA)**, Ejaan Alfabet A–Z untuk IELTS Listening, *Silent Letters*, & Aturan `-ed`/`-s`.
