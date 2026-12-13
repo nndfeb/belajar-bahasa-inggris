@@ -44,6 +44,12 @@ Pelajari file-file di bawah ini **secara berurutan dari atas ke bawah**. Jangan 
 - [level-5-ielts-mastery/05-bank-latihan-reading-dan-speaking-ielts.md](level-5-ielts-mastery/05-bank-latihan-reading-dan-speaking-ielts.md) — Mini Simulasi Academic Reading (10 Soal + Bedah Paraphrase) & Bank Latihan Speaking Part 1–3.
 - [level-5-ielts-mastery/06-bank-esai-task-2-lima-jenis-soal.md](level-5-ielts-mastery/06-bank-esai-task-2-lima-jenis-soal.md) — **Bank 5 Contoh Esai Task 2 Band 7.5+** (Opinion, Discussion, Adv/Disadv, Problem–Solution, Two-Part Question) + Bedah SPOK & Kosakata IPA.
 
+### Level 6 — Lanjutan (C1–C2): IELTS Band 8.0–9.0 Mastery
+- [level-6-lanjutan-c1-c2/01-grammar-tingkat-tinggi-c1-c2.md](level-6-lanjutan-c1-c2/01-grammar-tingkat-tinggi-c1-c2.md) — *Cleft Sentences*, *Mixed Conditionals*, *Conditional Inversion* (tanpa `If`), *Subjunctive*, *Modal Perfects*, & *Ellipsis/Substitution* + Bedah SPOK.
+- [level-6-lanjutan-c1-c2/02-connected-speech-dan-pronunciation-band-8-9.md](level-6-lanjutan-c1-c2/02-connected-speech-dan-pronunciation-band-8-9.md) — *Weak Forms*, *Linking*, *Intrusion*, *Elision*, *Assimilation*, & *Intonation* (Kunci Listening & Speaking Band 8.5–9.0!).
+- [level-6-lanjutan-c1-c2/03-ielts-writing-band-8-dan-9-upgrade.md](level-6-lanjutan-c1-c2/03-ielts-writing-band-8-dan-9-upgrade.md) — Lompatan Band 7.0 → Band 9.0: *Organic Cohesion*, *Concession & Refutation*, & Perbandingan Paragraf Band 6.5 vs 7.5 vs 9.0.
+- [level-6-lanjutan-c1-c2/04-ielts-listening-reading-passage-3-band-8-9.md](level-6-lanjutan-c1-c2/04-ielts-listening-reading-passage-3-band-8-9.md) — Menaklukkan *Reading Passage 3* (*Writer's Tone*, *YES/NO/NG*, *Inference*) & *Listening Part 3–4* (*Implicit Agreement*) + Simulasi C1.
+
 ### Paket File Hafalan (Buka & Ulang Setiap Hari 15 Menit!)
 - [hafalan/00-panduan-cara-baca-dan-ejaan.md](hafalan/00-panduan-cara-baca-dan-ejaan.md) — **Panduan Master Cara Baca (Ejaan Indonesia + IPA)**, Ejaan Alfabet A–Z untuk IELTS Listening, *Silent Letters*, & Aturan `-ed`/`-s`.
 - [hafalan/01-tabel-12-tenses-dan-spok.md](hafalan/01-tabel-12-tenses-dan-spok.md) — Peta Ringkas 12 Tenses + Analogi Garis Waktu + Pola SPOK + Mana yang Paling Sering Dipakai di IELTS.
@@ -52,6 +58,7 @@ Pelajari file-file di bawah ini **secara berurutan dari atas ke bawah**. Jangan 
 - [hafalan/04-preposisi-dan-kata-sering-tertukar.md](hafalan/04-preposisi-dan-kata-sering-tertukar.md) — 30 *Dependent Prepositions* & 18 Pasangan Kata Sering Tertukar di IELTS (`affect/effect`, `fewer/less`, `rise/raise`) + Cara Baca.
 - [hafalan/05-kamus-verb-wajib-hafal-sehari-hari-dan-akademik.md](hafalan/05-kamus-verb-wajib-hafal-sehari-hari-dan-akademik.md) — **Kamus 150+ *Verbs* (Kata Kerja Sehari-hari hingga Akademik)** (`V1`, `V2/V3`, Cara Baca + IPA, Arti, & Contoh SPOK).
 - [hafalan/06-kamus-adjective-adverb-dan-noun-wajib-hafal.md](hafalan/06-kamus-adjective-adverb-dan-noun-wajib-hafal.md) — **Kamus 180+ Kata** (50 Pasangan *Adjectives* Antonim, 40 *Adverbs*, & 40 *Abstract Nouns*) + Cara Baca (Ejaan Indonesia & IPA).
+- [hafalan/07-kosakata-dan-ekspresi-c1-c2-band-8-9.md](hafalan/07-kosakata-dan-ekspresi-c1-c2-band-8-9.md) — **Kamus C1–C2 (IELTS Band 8.0–9.0):** 50 Kata Akademik Presisi Tinggi & 20 Ekspresi Speaking Natural + Cara Baca (Ejaan Indonesia & IPA).
 
 ### Catatan Progres
 - [journal/progress-log.md](journal/progress-log.md) — Checklist progres per modul & catatan koreksi latihan.

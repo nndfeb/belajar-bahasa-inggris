@@ -40,6 +40,12 @@
 - [ ] `level-5-ielts-mastery/05-bank-latihan-reading-dan-speaking-ielts.md`
 - [ ] `level-5-ielts-mastery/06-bank-esai-task-2-lima-jenis-soal.md`
 
+### Level 6 — Lanjutan (C1–C2 / IELTS Band 8.0–9.0)
+- [ ] `level-6-lanjutan-c1-c2/01-grammar-tingkat-tinggi-c1-c2.md`
+- [ ] `level-6-lanjutan-c1-c2/02-connected-speech-dan-pronunciation-band-8-9.md`
+- [ ] `level-6-lanjutan-c1-c2/03-ielts-writing-band-8-dan-9-upgrade.md`
+- [ ] `level-6-lanjutan-c1-c2/04-ielts-listening-reading-passage-3-band-8-9.md`
+
 ### Hafalan Rutin
 - [ ] `hafalan/00-panduan-cara-baca-dan-ejaan.md`
 - [ ] `hafalan/01-tabel-12-tenses-dan-spok.md`
@@ -48,6 +54,7 @@
 - [ ] `hafalan/04-preposisi-dan-kata-sering-tertukar.md`
 - [ ] `hafalan/05-kamus-verb-wajib-hafal-sehari-hari-dan-akademik.md`
 - [ ] `hafalan/06-kamus-adjective-adverb-dan-noun-wajib-hafal.md`
+- [ ] `hafalan/07-kosakata-dan-ekspresi-c1-c2-band-8-9.md`
 
 ---
 
