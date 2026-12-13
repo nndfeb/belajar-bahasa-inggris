@@ -13,6 +13,10 @@ Pelajari file-file di bawah ini **secara berurutan dari atas ke bawah**. Jangan 
 - [90-day-study-plan-ielts.md](90-day-study-plan-ielts.md) — **Jadwal Belajar 90 Hari Menuju IELTS** (Peta harian & mingguan dari Hari 1 sampai Hari 90 + Checklist H-7 Ujian!).
 - [00-panduan-master-spok.md](00-panduan-master-spok.md) — **Peta Master SPOK Indonesia vs Inggris (`S - V - O - M - P - T`)**, 8 jenis kata (*Parts of Speech*), dan analogi "Kereta Kalimat".
 
+### Panduan Skill Inti (Membaca & Menulis dengan Baik)
+- [panduan-skill/01-panduan-membaca-dan-memahami-teks.md](panduan-skill/01-panduan-membaca-dan-memahami-teks.md) — Teknik *Chunking SPOK*, *Context Clues* (tebak kata tanpa kamus), *Pronoun Tracking*, & Latihan Reading Berjenjang A1 → IELTS.
+- [panduan-skill/02-panduan-menulis-kalimat-hingga-paragraf.md](panduan-skill/02-panduan-menulis-kalimat-hingga-paragraf.md) — Memutus kebiasaan "Indoglish", merakit paragraf burger PEEL, teknik estafet kalimat, aturan tanda baca, & checklist *self-editing*.
+
 ### Level 1 — Pemula (A1): Membangun Kerangka Kalimat yang Sah
 - [level-1-pemula-a1/01-kalimat-foto-to-be-dan-pronouns.md](level-1-pemula-a1/01-kalimat-foto-to-be-dan-pronouns.md) — Kalimat Nominal (*To Be*: `am/is/are`), Pronouns, Positif/Negatif/Tanya, & Perkenalan.
 - [level-1-pemula-a1/02-kalimat-video-simple-present.md](level-1-pemula-a1/02-kalimat-video-simple-present.md) — Kalimat Verbal (*Simple Present*: `V1`, `s/es`, `do/does`), Bedah SPOK Aksi, & Rutinitas.
@@ -46,6 +50,8 @@ Pelajari file-file di bawah ini **secara berurutan dari atas ke bawah**. Jangan 
 - [hafalan/02-irregular-verbs-wajib-hafal.md](hafalan/02-irregular-verbs-wajib-hafal.md) — 100+ Kata Kerja Tidak Beraturan (`V1–V2–V3`) + **Cara Baca (Ejaan Indonesia + IPA)**, dikelompokkan berdasarkan pola bunyi.
 - [hafalan/03-bank-kosakata-berjenjang-a1-ielts.md](hafalan/03-bank-kosakata-berjenjang-a1-ielts.md) — Kosakata inti per level + Tabel **Upgrade Kata A1 → B2/IELTS** + **Cara Baca (Ejaan Indonesia + IPA)**.
 - [hafalan/04-preposisi-dan-kata-sering-tertukar.md](hafalan/04-preposisi-dan-kata-sering-tertukar.md) — 30 *Dependent Prepositions* & 18 Pasangan Kata Sering Tertukar di IELTS (`affect/effect`, `fewer/less`, `rise/raise`) + Cara Baca.
+- [hafalan/05-kamus-verb-wajib-hafal-sehari-hari-dan-akademik.md](hafalan/05-kamus-verb-wajib-hafal-sehari-hari-dan-akademik.md) — **Kamus 150+ *Verbs* (Kata Kerja Sehari-hari hingga Akademik)** (`V1`, `V2/V3`, Cara Baca + IPA, Arti, & Contoh SPOK).
+- [hafalan/06-kamus-adjective-adverb-dan-noun-wajib-hafal.md](hafalan/06-kamus-adjective-adverb-dan-noun-wajib-hafal.md) — **Kamus 180+ Kata** (50 Pasangan *Adjectives* Antonim, 40 *Adverbs*, & 40 *Abstract Nouns*) + Cara Baca (Ejaan Indonesia & IPA).
 
 ### Catatan Progres
 - [journal/progress-log.md](journal/progress-log.md) — Checklist progres per modul & catatan koreksi latihan.

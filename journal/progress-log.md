@@ -7,9 +7,11 @@
 
 ## Checklist Kurikulum
 
-### Fondasi
+### Fondasi & Skill Inti
 - [ ] `90-day-study-plan-ielts.md` — Jadwal Belajar 90 Hari Menuju IELTS
 - [ ] `00-panduan-master-spok.md` — Peta Master SPOK (`S-V-O-M-P-T`) & 8 Parts of Speech
+- [ ] `panduan-skill/01-panduan-membaca-dan-memahami-teks.md` — Membaca & Memahami Teks (Chunking SPOK & Context Clues)
+- [ ] `panduan-skill/02-panduan-menulis-kalimat-hingga-paragraf.md` — Menulis Natural Bebas "Indoglish" & Paragraf PEEL
 
 ### Level 1 — Pemula (A1)
 - [ ] `level-1-pemula-a1/01-kalimat-foto-to-be-dan-pronouns.md`
@@ -44,6 +46,8 @@
 - [ ] `hafalan/02-irregular-verbs-wajib-hafal.md`
 - [ ] `hafalan/03-bank-kosakata-berjenjang-a1-ielts.md`
 - [ ] `hafalan/04-preposisi-dan-kata-sering-tertukar.md`
+- [ ] `hafalan/05-kamus-verb-wajib-hafal-sehari-hari-dan-akademik.md`
+- [ ] `hafalan/06-kamus-adjective-adverb-dan-noun-wajib-hafal.md`
 
 ---
 
