@@ -7,9 +7,13 @@
 
 ## Peta Lengkap File Belajar (Urutan Step-by-Step)
 
-Pelajari file-file di bawah ini **secara berurutan dari atas ke bawah**. Jangan lompat level sebelum paham logika SPOK dan hafal pola dasarnya.
+Urutan di bawah ini adalah **jalur penuh**. Titik mulai ditentukan oleh tes penempatan, bukan selalu dari Level 1. Setelah titik mulai, jangan pindah modul sebelum lolos syarat **80%** dan kesalahan minggu itu sudah dicatat lalu diulang.
 
 ### Fondasi Wajib (Baca Pertama Kali!)
+- [00-tes-penempatan.md](00-tes-penempatan.md) — **Tes Penempatan (Hari 0) & Syarat Naik Level.** 32 nomor, ambang 7/8 per bagian, plus aturan kapan boleh pindah modul.
+- [journal/progress-log.md](journal/progress-log.md) — **Lembar kerja:** hasil tes, skor tiap modul, jurnal kesalahan, skor listening, dan hari siklus hafalan.
+- [latihan/01-listening-berjenjang.md](latihan/01-listening-berjenjang.md) — **Listening berjenjang Set A–G** (ejaan, angka, dikte, Part 1–4). Naskah disembunyikan dan dibacakan satu kali.
+- [hafalan/08-jadwal-ulang-dan-soal-harian.md](hafalan/08-jadwal-ulang-dan-soal-harian.md) — **Siklus ulang 14 hari** plus 8 soal campuran. Cek lagi pada hari +1, +3, +7, +14.
 - [90-day-study-plan-ielts.md](90-day-study-plan-ielts.md) — **Jadwal Belajar 90 Hari Menuju IELTS** (Peta harian & mingguan dari Hari 1 sampai Hari 90 + Checklist H-7 Ujian!).
 - [00-panduan-master-spok.md](00-panduan-master-spok.md) — **Peta Master SPOK Indonesia vs Inggris (`S - V - O - M - P - T`)**, 8 jenis kata (*Parts of Speech*), dan analogi "Kereta Kalimat".
 
@@ -59,6 +63,7 @@ Pelajari file-file di bawah ini **secara berurutan dari atas ke bawah**. Jangan 
 - [hafalan/05-kamus-verb-wajib-hafal-sehari-hari-dan-akademik.md](hafalan/05-kamus-verb-wajib-hafal-sehari-hari-dan-akademik.md) — **Kamus 150+ *Verbs* (Kata Kerja Sehari-hari hingga Akademik)** (`V1`, `V2/V3`, Cara Baca + IPA, Arti, & Contoh SPOK).
 - [hafalan/06-kamus-adjective-adverb-dan-noun-wajib-hafal.md](hafalan/06-kamus-adjective-adverb-dan-noun-wajib-hafal.md) — **Kamus 180+ Kata** (50 Pasangan *Adjectives* Antonim, 40 *Adverbs*, & 40 *Abstract Nouns*) + Cara Baca (Ejaan Indonesia & IPA).
 - [hafalan/07-kosakata-dan-ekspresi-c1-c2-band-8-9.md](hafalan/07-kosakata-dan-ekspresi-c1-c2-band-8-9.md) — **Kamus C1–C2 (IELTS Band 8.0–9.0):** 50 Kata Akademik Presisi Tinggi & 20 Ekspresi Speaking Natural + Cara Baca (Ejaan Indonesia & IPA).
+- [hafalan/08-jadwal-ulang-dan-soal-harian.md](hafalan/08-jadwal-ulang-dan-soal-harian.md) — **Jadwal ulang** (hari +1, +3, +7, +14, +30) dan dua bank soal campuran, 5 soal dasar + 3 soal lanjut.
 
 ### Catatan Progres
 - [journal/progress-log.md](journal/progress-log.md) — Checklist progres per modul & catatan koreksi latihan.
@@ -82,8 +87,8 @@ Dengan memahami **SPOK** sejak Level 1:
 
 ## Metode Belajar & Hafalan Harian yang Disarankan (60 Menit/Hari)
 
-1. **15 Menit — Hafalan Pagi (Active Recall):** Buka folder `hafalan/`. Tutup kolom bahasa Inggrisnya, lalu coba sebutkan dari arti bahasa Indonesia.
+1. **15 Menit — Hafalan Pagi (Active Recall):** Ikuti hari siklus di `hafalan/08-jadwal-ulang-dan-soal-harian.md`. Tutup kolom halaman hari itu, lalu kerjakan soalnya tanpa mengintip.
 2. **25 Menit — Pelajari 1 Sub-bab Materi:** Baca analoginya, perhatikan label `[S] [P] [O] [K]`, lalu kerjakan latihan mandiri & cocokkan dengan kunci jawaban.
-3. **10 Menit — Produksi Kalimat Sendiri (Writing):** Buat 5 kalimat versi dirimu sendiri menggunakan pola SPOK yang baru dipelajari.
+3. **10 Menit — Produksi Kalimat Sendiri (Writing):** Buat 5 kalimat versi dirimu sendiri menggunakan pola SPOK yang baru dipelajari. Setiap kalimat yang salah masuk ke jurnal dengan **satu kode jenis**, lalu diulang di hari review.
 4. **10 Menit — Baca Lantang (Speaking & Listening):** Ucapkan kalimat contoh dengan suara keras agar mulut dan telinga terbiasa.
 # belajar-bahasa-inggris

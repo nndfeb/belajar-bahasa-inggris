@@ -3,16 +3,28 @@
 > **Komitmen Waktu Ideal:** **75–90 Menit per Hari** (6 hari belajar aktif + 1 hari review santai setiap minggu).
 > **Prinsip Utama:** **Konsistensi mengalahkan maraton!** Lebih baik 75 menit setiap hari selama 90 hari daripada belajar 6 jam sehari lalu berhenti di minggu kedua.
 
+### Hari 0 — Sebelum Hari 1
+
+Kerjakan [00-tes-penempatan.md](00-tes-penempatan.md) (25–30 menit), lalu isi hasilnya di [journal/progress-log.md](journal/progress-log.md).
+
+- Bagian pertama yang benarnya **di bawah 7/8** adalah level mulai. Jadwal di bawah ini tetap urutannya, tetapi kamu **masuk pada fase level itu**, bukan memaksa semua orang mulai dari A1.
+- Jika Bagian A belum lolos, ikuti Fase 1 dari Hari 1.
+- Jika A lolos tetapi B belum, mulai di **Minggu 3**.
+- Jika A dan B lolos tetapi C belum, mulai di **Minggu 5**.
+- Jika A–C lolos tetapi D belum, mulai di **Minggu 7**.
+- Jika A–D lolos (masing-masing ≥ 7/8), mulai di **Minggu 9**.
+- Pindah modul hanya setelah latihan mandiri **≥ 80%**. Di hari review, ulang 3 jenis kesalahan terbanyak minggu itu (5 kalimat baru, minimal 4 benar).
+
 ---
 
 ## Pola Rutinitas Harian (Template 75 Menit/Hari)
 
 | Sesi | Durasi | Aktivitas | File yang Dibuka |
 |---|---|---|---|
-| **1. Pemanasan & Hafalan** | 15 menit | *Active Recall*: tutup kolom Inggris, ucapkan lantang cara baca + IPA (10 kata baru + ulang 10 kata kemarin). | Folder `hafalan/` (`00`–`04`) |
+| **1. Pemanasan & Hafalan** | 15 menit | Tutup kolom sesuai hari siklus, lalu 5 atau 8 soal campuran. Salah pada cek ulang mengembalikan item itu ke "besok". | `hafalan/08-jadwal-ulang-dan-soal-harian.md` |
 | **2. Materi Utama & SPOK** | 30 menit | Pelajari 1 sub-bab modul, pahami analoginya, kerjakan latihan & cek kunci jawaban. | Folder `level-1` s/d `level-5` |
-| **3. Praktik Output (Tulis/Bicara)** | 20 menit | Tulis 5 kalimat / 1 paragraf SPOK sendiri, ATAU rekam jawaban Speaking 2 menit. | Catat koreksi di `journal/progress-log.md` |
-| **4. Input Telinga (Listening)** | 10 menit | Dengarkan BBC 6 Minute English / TED-Ed / Cambridge IELTS Audio + *shadowing* 3 kalimat. | Audio online + transkrip |
+| **3. Praktik Output (Tulis/Bicara)** | 20 menit | Tulis 5 kalimat / 1 paragraf SPOK sendiri, ATAU rekam jawaban Speaking 2 menit. | Satu kesalahan = satu baris + satu kode di `journal/progress-log.md` |
+| **4. Input Telinga (Listening)** | 10–15 menit | Satu set dari latihan berjenjang. Naskah dibacakan sekali, jangan dibaca mata. BBC atau Cambridge dipakai setelah Set G lolos. | `latihan/01-listening-berjenjang.md` |
 
 ---
 

@@ -84,6 +84,6 @@ Ini adalah "pembunuh skor" terbesar! Pahami perbedaannya dengan **Analogi Pengad
 
 ## 5. Checklist Latihan Harian Listening & Reading
 
-- **Listening:** Dengarkan BBC 6 Minute English / TED-Ed / Cambridge IELTS Practice Tests. Setelah latihan, **baca transkripnya** untuk menemukan kenapa kamu terkecoh *distractor* atau *paraphrase*.
+- **Listening:** Kerjakan dulu [latihan/01-listening-berjenjang.md](../latihan/01-listening-berjenjang.md) (Set A sampai G, naskah dibacakan satu kali). Setelah Set G lolos, lanjut ke BBC 6 Minute English / TED-Ed / Cambridge IELTS. Baca transkrip hanya **setelah** jawaban tertulis, untuk melihat *distractor* dan ejaan yang terlewat.
 - **Reading:** Buat **Tabel Paraphrase** setiap selesai mengerjakan 1 teks Cambridge IELTS:
   `Kata di Soal` ↔ `Kata di Teks` (misal: `financial support` ↔ `funding`, `declined sharply` ↔ `plummeted`). Ini cara tercepat menembus Band 7.5+!
